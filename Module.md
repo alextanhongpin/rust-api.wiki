@@ -25,11 +25,14 @@ impl CarService {
 To call this in `main.rs`:
 
 ```rust
-// Call the module `car`. Optionally you can use car::CarService;
-use car;
+// main.rs
+
+mod car;
+
+use car::CarService;
 
 fn main() {
-  let newCar = car::CarService::new(4.50);
+  let newCar = CarService::new(4.50);
   let cost = newCar.charge();
   println!("got charged: {}", cost);
 }
