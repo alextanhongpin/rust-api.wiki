@@ -24,3 +24,11 @@ fn main() {
     println!("{:?}", data);
 }
 ```
+
+Output:
+
+```bash
+Err("An error occured")
+got something: "Got result"
+Ok("Got result")
+```
