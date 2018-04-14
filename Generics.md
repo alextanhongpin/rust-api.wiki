@@ -40,5 +40,13 @@ fn main() {
     p2.print_id();
     println!("The id is {:?}", p2.get_id());
 }
+```
 
+Output:
+
+```bash
+Alpha id is "1"
+The id is "1"
+Beta id is 2
+The id is 2
 ```
